@@ -1,0 +1,31 @@
+# Be a Good Leader
+
+> Leadership training to become a good leader — management, coaching, empathy, and performance-driven leadership.
+
+## About
+
+Be a Good Leader is a blog dedicated to leadership training and management development. It covers personal development, performance leadership, and future leadership skills. The content is aimed at managers and aspiring leaders who want to improve their leadership effectiveness through proven strategies, training recommendations, and practical advice.
+
+## Main Content
+
+### Categories
+- Personal Development: growth mindset, emotional intelligence, self-improvement
+- Performance Leadership: goal setting, accountability, team management, training
+- Certified Leader of the Future: future skills, digital leadership, remote teams
+
+## Recent Articles
+
+- How to Be a Good Leader? — Top 5 skills every manager needs with training recommendations from leading providers.
+- Future Skills Every Leader Needs — The essential skills leaders must develop to stay relevant in a rapidly changing world.
+- Setting Clear Performance Goals — A practical guide to setting performance goals that drive results and keep teams aligned.
+- Growth Mindset for Leaders — How adopting a growth mindset can transform leadership effectiveness and team performance.
+- Emotional Intelligence in the Workplace — Understanding emotional intelligence and its critical role in effective leadership.
+- Building a Culture of Accountability — How leaders can foster accountability in their teams without micromanaging.
+- Leading Remote Teams Effectively — Strategies and best practices for leading distributed and remote teams.
+
+## Technical Information
+
+- Generator: Hugo
+- Hosting: GitHub Pages
+- Sitemap: https://example.github.io/be-a-good-leader/sitemap.xml
+- RSS: https://example.github.io/be-a-good-leader/index.xml

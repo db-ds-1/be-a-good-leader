@@ -1,0 +1,75 @@
+<!-- Canonical -->
+<link rel="canonical" href="{{ .Permalink }}">
+
+{{ if .IsPage }}
+<!-- JSON-LD Schema.org : FAQPage (articles with FAQ) -->
+{{ if .Params.author }}
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "What is the most important skill for a good leader?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Emotional intelligence is widely considered the most important leadership skill. It enables leaders to understand and manage their own emotions, empathize with others, and navigate complex interpersonal dynamics."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can leadership skills be learned or are they innate?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Leadership skills can absolutely be learned and developed. The most critical skills such as communication, coaching, and decision-making are developed through training, practice, and experience."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How long does it take to become a good leader?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "There is no fixed timeline. Most leadership development experts suggest that significant progress can be made within 6 to 12 months of dedicated training and coaching."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is the difference between a manager and a leader?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A manager focuses on processes, planning, and ensuring tasks are completed. A leader focuses on vision, inspiration, and empowering people. The best professionals combine both roles."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How does empathy improve leadership effectiveness?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Empathy improves leadership effectiveness by building trust, reducing conflict, and increasing team engagement. Studies show that empathetic leaders achieve better business outcomes across all key metrics."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What training programs are best for experienced managers?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For managers with 5 or more years of experience, programs from Cegos, the Center for Creative Leadership (CCL), and INSEAD Executive Education are highly recommended."
+            }
+        }
+    ]
+}
+</script>
+{{ end }}
+
+<!-- JSON-LD Schema.org : Person (author) -->
+{{ with .Params.author }}
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "{{ . }}"
+}
+</script>
+{{ end }}
+{{ end }}
